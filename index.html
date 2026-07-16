@@ -1,0 +1,653 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="城东社区×中国邮政党建共建活动：邮政反诈+防溺水暑期安全宣传，2026年7月22日下午3点文化站三楼会议室">
+<title>童心向党·安全童行 — 城东社区党建共建活动通知</title>
+<style>
+:root{
+  --red:#B71C1C;
+  --red-deep:#8B1414;
+  --red-tint:#FBF2F2;
+  --red-line:rgba(183,28,28,0.14);
+  --ink:#1A1A1A;
+  --ink-2:#3D3D3D;
+  --muted:#8A8A8A;
+  --bg:#FAF8F3;
+  --paper:#FFFFFF;
+  --line:#E5E1D8;
+  --line-2:#D8D3C7;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  font-family:'PingFang SC','Microsoft YaHei','微软雅黑',-apple-system,BlinkMacSystemFont,sans-serif;
+  background:var(--bg);
+  color:var(--ink);
+  line-height:1.75;
+  font-size:15px;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+.serif{font-family:'Songti SC','STSong','SimSun','宋体',serif}
+.wrap{
+  max-width:480px;
+  margin:0 auto;
+  background:var(--bg);
+  min-height:100vh;
+  position:relative;
+}
+
+/* 顶部红线 */
+.topbar{height:4px;background:var(--red)}
+
+/* ===== 头部 ===== */
+.head{padding:2.2rem 1.5rem 1.6rem}
+.head .tag{
+  display:inline-block;
+  font-size:0.72rem;
+  color:var(--red);
+  border:1px solid var(--red);
+  padding:0.14rem 0.55rem;
+  letter-spacing:0.14em;
+  margin-bottom:1.1rem;
+  font-weight:600;
+}
+.head h1{
+  font-size:2rem;
+  font-weight:700;
+  color:var(--ink);
+  line-height:1.32;
+  letter-spacing:0.02em;
+  position:relative;
+  padding-left:0.85rem;
+  margin-bottom:0.6rem;
+}
+.head h1::before{
+  content:'';
+  position:absolute;
+  left:0;top:0.15rem;bottom:0.15rem;
+  width:4px;
+  background:var(--red);
+}
+.head .sub{
+  font-size:0.92rem;
+  color:var(--ink-2);
+  padding-left:0.85rem;
+  margin-bottom:1.5rem;
+  line-height:1.65;
+}
+.head .orgs{
+  padding-left:0.85rem;
+  font-size:0.78rem;
+  color:var(--muted);
+  line-height:2;
+  border-top:1px solid var(--line);
+  padding-top:1rem;
+}
+.head .orgs b{
+  color:var(--red);
+  font-weight:600;
+  margin-right:0.45rem;
+  letter-spacing:0.04em;
+}
+
+/* ===== 区块通用 ===== */
+.sec{padding:2rem 1.5rem}
+.pt0{padding-top:0}
+.sec-head{margin-bottom:1.35rem}
+.sec-head h2{
+  font-size:1.25rem;
+  font-weight:700;
+  color:var(--ink);
+  letter-spacing:0.03em;
+}
+.sec-head .bar{
+  width:28px;height:2px;
+  background:var(--red);
+  margin-top:0.5rem;
+}
+
+/* ===== 核心信息 ===== */
+.info{padding:0 1.5rem 1.2rem}
+.info-card{
+  background:var(--paper);
+  border:1px solid var(--line);
+  border-left:3px solid var(--red);
+}
+.info-row{
+  display:flex;
+  align-items:flex-start;
+  padding:0.92rem 1.1rem;
+  border-bottom:1px solid var(--line);
+}
+.info-row:last-child{border-bottom:none}
+.info-row .lbl{
+  flex:0 0 60px;
+  font-size:0.8rem;
+  color:var(--red);
+  font-weight:600;
+  position:relative;
+  padding-left:0.72rem;
+  padding-top:0.05rem;
+  letter-spacing:0.04em;
+}
+.info-row .lbl::before{
+  content:'';
+  position:absolute;
+  left:0;top:0.58rem;
+  width:4px;height:4px;
+  background:var(--red);
+}
+.info-row .val{
+  flex:1;
+  font-size:0.88rem;
+  color:var(--ink);
+  font-weight:500;
+  line-height:1.6;
+}
+.info-row .val strong{color:var(--red);font-weight:700}
+
+/* ===== 活动亮点 ===== */
+.hl-item{
+  display:flex;
+  gap:1rem;
+  padding:1.05rem 0;
+  border-bottom:1px solid var(--line);
+}
+.hl-item:first-child{padding-top:0.2rem}
+.hl-item:last-child{border-bottom:none;padding-bottom:0.2rem}
+.hl-no{
+  flex:0 0 auto;
+  font-size:1.5rem;
+  font-weight:700;
+  color:var(--red);
+  line-height:1;
+  min-width:2.1rem;
+}
+.hl-body h3{
+  font-size:0.98rem;
+  font-weight:700;
+  color:var(--ink);
+  margin-bottom:0.28rem;
+  letter-spacing:0.01em;
+}
+.hl-body p{
+  font-size:0.8rem;
+  color:var(--muted);
+  line-height:1.65;
+}
+
+/* ===== 活动流程 时间轴 ===== */
+.tl{
+  position:relative;
+  padding-left:1.35rem;
+}
+.tl::before{
+  content:'';
+  position:absolute;
+  left:3px;top:8px;bottom:8px;
+  width:2px;
+  background:var(--line-2);
+}
+.tl-item{
+  position:relative;
+  padding-bottom:1.4rem;
+}
+.tl-item:last-child{padding-bottom:0}
+.tl-item::before{
+  content:'';
+  position:absolute;
+  left:-1.35rem;top:5px;
+  width:8px;height:8px;
+  background:var(--red);
+}
+.tl-item:last-child::before{background:var(--red-deep)}
+.tl-time{
+  font-size:0.88rem;
+  font-weight:700;
+  color:var(--red);
+  margin-bottom:0.18rem;
+  letter-spacing:0.03em;
+}
+.tl-title{
+  font-size:0.96rem;
+  font-weight:700;
+  color:var(--ink);
+  margin-bottom:0.22rem;
+}
+.tl-desc{
+  font-size:0.8rem;
+  color:var(--muted);
+  line-height:1.65;
+}
+
+/* ===== 志愿者招募 ===== */
+.vol{
+  background:var(--red-tint);
+  border:1px solid var(--red-line);
+  padding:1.4rem 1.3rem;
+}
+.vol-top{
+  display:flex;
+  align-items:baseline;
+  gap:0.55rem;
+  margin-bottom:1.1rem;
+}
+.vol-num{
+  font-size:2.6rem;
+  font-weight:700;
+  color:var(--red);
+  line-height:1;
+}
+.vol-numlabel{
+  font-size:0.85rem;
+  color:var(--ink-2);
+  font-weight:500;
+}
+.vol-section{margin-top:0.95rem}
+.vol-sub{
+  font-size:0.76rem;
+  color:var(--red);
+  font-weight:700;
+  margin-bottom:0.4rem;
+  letter-spacing:0.08em;
+  position:relative;
+  padding-left:0.7rem;
+}
+.vol-sub::before{
+  content:'';
+  position:absolute;
+  left:0;top:0.42rem;
+  width:3px;height:3px;
+  background:var(--red);
+}
+.vol-section p{
+  font-size:0.82rem;
+  color:var(--ink-2);
+  line-height:1.75;
+}
+.vol-perks{
+  display:flex;
+  gap:0.6rem;
+  margin-top:0.4rem;
+  flex-wrap:wrap;
+}
+.vol-perk{
+  font-size:0.78rem;
+  color:var(--ink);
+  background:rgba(255,255,255,0.75);
+  border:1px solid var(--red-line);
+  padding:0.5rem 0.85rem;
+  line-height:1.4;
+}
+.vol-perk b{color:var(--red);font-weight:700;margin-right:0.3rem}
+
+/* ===== 报名方式 ===== */
+.su-list{
+  margin-bottom:1.5rem;
+}
+.su-row{
+  display:flex;
+  align-items:center;
+  gap:0.8rem;
+  padding:0.85rem 0;
+  border-bottom:1px solid var(--line);
+}
+.su-row:last-child{border-bottom:none}
+.su-lbl{
+  font-size:0.78rem;
+  color:var(--muted);
+  flex:0 0 62px;
+  letter-spacing:0.04em;
+}
+.su-val{
+  font-size:0.95rem;
+  color:var(--ink);
+  font-weight:600;
+}
+.su-val a{
+  color:var(--red);
+  text-decoration:none;
+  font-weight:700;
+  letter-spacing:0.02em;
+}
+.su-val a:active{color:var(--red-deep)}
+.su-val.muted{font-weight:400;color:var(--muted);font-size:0.82rem}
+.qr-wrap{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  gap:0.6rem;
+  padding-top:0.3rem;
+}
+.qr{
+  width:152px;height:152px;
+  background:#fff;
+  border:1px solid var(--line);
+  position:relative;
+  overflow:hidden;
+}
+.qr::before{
+  content:'';
+  position:absolute;
+  inset:14px;
+  background-image:
+    linear-gradient(var(--line) 1px,transparent 1px),
+    linear-gradient(90deg,var(--line) 1px,transparent 1px);
+  background-size:11px 11px;
+  opacity:0.55;
+}
+.qr-c{
+  position:absolute;
+  width:26px;height:26px;
+  border:5px solid var(--ink);
+  background:#fff;
+  z-index:1;
+}
+.qr-c.tl{top:14px;left:14px}
+.qr-c.tr{top:14px;right:14px}
+.qr-c.bl{bottom:14px;left:14px}
+.qr-txt{
+  position:absolute;
+  inset:0;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background:rgba(255,255,255,0.92);
+  font-size:0.72rem;
+  color:var(--muted);
+  text-align:center;
+  line-height:1.7;
+  z-index:2;
+}
+.qr-cap{
+  font-size:0.76rem;
+  color:var(--muted);
+  letter-spacing:0.02em;
+}
+
+/* ===== 温馨提示 ===== */
+.notice{
+  background:var(--paper);
+  border:1px solid var(--line);
+  padding:1.25rem 1.35rem 1.4rem;
+}
+.notice h3{
+  font-size:0.98rem;
+  font-weight:700;
+  color:var(--ink);
+  margin-bottom:0.9rem;
+  padding-bottom:0.55rem;
+  border-bottom:2px solid var(--red);
+  display:inline-block;
+  letter-spacing:0.03em;
+}
+.notice ol{
+  list-style:none;
+  counter-reset:n;
+}
+.notice li{
+  counter-increment:n;
+  font-size:0.82rem;
+  color:var(--ink-2);
+  line-height:1.75;
+  padding:0.42rem 0 0.42rem 1.7rem;
+  position:relative;
+}
+.notice li::before{
+  content:counter(n,decimal-leading-zero);
+  position:absolute;
+  left:0;top:0.46rem;
+  font-size:0.72rem;
+  color:var(--red);
+  font-weight:700;
+  font-family:'Songti SC','STSong','SimSun',serif;
+}
+.notice li strong{color:var(--red);font-weight:700}
+
+/* ===== 底部 ===== */
+.foot{
+  border-top:1px solid var(--line);
+  padding:1.8rem 1.5rem 2rem;
+  margin-top:0.5rem;
+}
+.foot .f-org{
+  font-size:0.8rem;
+  color:var(--ink-2);
+  line-height:2;
+  margin-bottom:0.9rem;
+}
+.foot .f-org b{
+  color:var(--red);
+  font-weight:600;
+  margin-right:0.45rem;
+  letter-spacing:0.04em;
+}
+.foot .f-note{
+  font-size:0.72rem;
+  color:var(--muted);
+  line-height:1.75;
+  padding-top:0.9rem;
+  border-top:1px solid var(--line);
+}
+.foot .f-date{
+  font-size:0.72rem;
+  color:var(--muted);
+  margin-top:0.7rem;
+  letter-spacing:0.06em;
+}
+.foot-line{
+  height:3px;
+  background:var(--red);
+}
+
+/* ===== 响应式 ===== */
+@media (min-width:600px){
+  body{font-size:16px}
+  .head h1{font-size:2.3rem}
+  .wrap{box-shadow:0 0 0 1px var(--line)}
+}
+@media (max-width:360px){
+  .head h1{font-size:1.72rem}
+  .head{padding:1.8rem 1.2rem 1.4rem}
+  .sec{padding:1.8rem 1.2rem}
+  .info{padding:0 1.2rem 1rem}
+  .info-row{padding:0.8rem 0.9rem}
+  .info-row .lbl{flex:0 0 54px;font-size:0.76rem}
+  .vol{padding:1.2rem 1.1rem}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="topbar"></div>
+
+  <!-- ===== 头部 ===== -->
+  <header class="head">
+    <span class="tag">党建共建</span>
+    <h1 class="serif">童心向党·安全童行</h1>
+    <p class="sub">邮政反诈 + 防溺水 暑期安全宣传共建活动</p>
+    <div class="orgs">
+      <div><b>主办</b>英城街道城东社区居委会</div>
+      <div><b>协办</b>中国邮政集团英德市总支部委员会</div>
+    </div>
+  </header>
+
+  <!-- ===== 核心信息 ===== -->
+  <div class="info">
+    <div class="info-card">
+      <div class="info-row">
+        <div class="lbl">时间</div>
+        <div class="val">2026年7月22日（周三）<br>下午 3:00 - 5:00</div>
+      </div>
+      <div class="info-row">
+        <div class="lbl">地点</div>
+        <div class="val">文化站三楼 会议室</div>
+      </div>
+      <div class="info-row">
+        <div class="lbl">对象</div>
+        <div class="val">6-12岁儿童，限<strong>30名</strong>，先到先得<br>需监护人陪同</div>
+      </div>
+      <div class="info-row">
+        <div class="lbl">停车</div>
+        <div class="val">社区内设停车场，方便接送</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===== 活动亮点 ===== -->
+  <section class="sec">
+    <div class="sec-head">
+      <h2 class="serif">活动亮点</h2>
+      <div class="bar"></div>
+    </div>
+    <div class="hl-item">
+      <div class="hl-no serif">01</div>
+      <div class="hl-body">
+        <h3>邮政反诈学习</h3>
+        <p>快递理赔、包裹诈骗揭秘，守护家庭钱包</p>
+      </div>
+    </div>
+    <div class="hl-item">
+      <div class="hl-no serif">02</div>
+      <div class="hl-body">
+        <h3>防溺水安全课</h3>
+        <p>"六不准"口诀+自救方法，珍爱生命</p>
+      </div>
+    </div>
+    <div class="hl-item">
+      <div class="hl-no serif">03</div>
+      <div class="hl-body">
+        <h3>盲盒知识抢答</h3>
+        <p>学中玩玩中学，答对抽盲盒赢好礼</p>
+      </div>
+    </div>
+    <div class="hl-item">
+      <div class="hl-no serif">04</div>
+      <div class="hl-body">
+        <h3>零食签退礼</h3>
+        <p>人人有份，开开心心学安全带回家</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 活动流程 ===== -->
+  <section class="sec pt0">
+    <div class="sec-head">
+      <h2 class="serif">活动流程</h2>
+      <div class="bar"></div>
+    </div>
+    <div class="tl">
+      <div class="tl-item">
+        <div class="tl-time serif">15:00</div>
+        <div class="tl-title">签到入场</div>
+        <div class="tl-desc">签到登记，领取姓名贴纸，分组就坐</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-time serif">15:10</div>
+        <div class="tl-title">破冰游戏 · 抢凳子</div>
+        <div class="tl-desc">音乐响起绕圈走，抢到凳子抽盲盒</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-time serif">15:30</div>
+        <div class="tl-title">防诈骗宣讲 + 知识抢答</div>
+        <div class="tl-desc">动画视频学习，10道趣味抢答赢大盲盒</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-time serif">16:00</div>
+        <div class="tl-title">防溺水宣讲 + 知识抢答</div>
+        <div class="tl-desc">"六不准"安全课，10道抢答继续赢奖</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-time serif">16:40</div>
+        <div class="tl-title">签退领礼 · 有序离场</div>
+        <div class="tl-desc">人人有签退礼品，确认家长接走</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 志愿者招募 ===== -->
+  <section class="sec pt0">
+    <div class="sec-head">
+      <h2 class="serif">志愿者招募</h2>
+      <div class="bar"></div>
+    </div>
+    <div class="vol">
+      <div class="vol-top">
+        <span class="vol-num serif">5</span>
+        <span class="vol-numlabel">名志愿者</span>
+      </div>
+      <div class="vol-section">
+        <div class="vol-sub">招募要求</div>
+        <p>年满18周岁成人，热心公益，协助签到接待、秩序维护、带队分组等</p>
+      </div>
+      <div class="vol-section">
+        <div class="vol-sub">志愿者福利</div>
+        <div class="vol-perks">
+          <div class="vol-perk"><b>i志愿时长</b>2小时</div>
+          <div class="vol-perk"><b>精美伴手礼</b>一份</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== 报名方式 ===== -->
+  <section class="sec pt0">
+    <div class="sec-head">
+      <h2 class="serif">报名方式</h2>
+      <div class="bar"></div>
+    </div>
+    <div class="su-list">
+      <div class="su-row">
+        <div class="su-lbl">联系人</div>
+        <div class="su-val">曾云燕</div>
+      </div>
+      <div class="su-row">
+        <div class="su-lbl">报名电话</div>
+        <div class="su-val"><a href="tel:18933453287">18933453287</a></div>
+      </div>
+      <div class="su-row">
+        <div class="su-lbl">志愿者</div>
+        <div class="su-val muted">电话或微信联系报名</div>
+      </div>
+    </div>
+    <div class="qr-wrap">
+      <img src="儿童报名二维码.png" alt="儿童报名二维码" style="width:168px;height:168px;border:1px solid var(--line);display:block">
+      <div class="qr-cap">扫码填写儿童报名表</div>
+    </div>
+  </section>
+
+  <!-- ===== 温馨提示 ===== -->
+  <section class="sec pt0">
+    <div class="notice">
+      <h3>温馨提示</h3>
+      <ol>
+        <li>儿童参与<strong>需监护人陪同</strong>，请家长全程在场</li>
+        <li>名额有限，<strong>先到先得</strong>，额满即止</li>
+        <li>社区内设有停车场，方便家长接送</li>
+        <li>请提前10分钟到场签到</li>
+        <li>活动全程约2小时，16:50左右结束</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- ===== 底部 ===== -->
+  <footer class="foot">
+    <div class="f-org">
+      <div><b>主办单位</b>英城街道城东社区居委会</div>
+      <div><b>协办单位</b>中国邮政集团英德市总支部委员会</div>
+    </div>
+    <div class="f-note">
+      本活动为党建共建公益活动，不收取任何费用<br>
+      最终解释权归主办方所有
+    </div>
+    <div class="f-date">2026年7月</div>
+  </footer>
+  <div class="foot-line"></div>
+
+</div>
+</body>
+</html>
